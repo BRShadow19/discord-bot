@@ -18,7 +18,7 @@ RUN yes | python3.12 -m pip install asyncio && \
  yes | python3.12 -m pip install spotipy && yes | python3.12 -m pip install pynacl && yes | python3.12 -m pip install python-dotenv && \
  yes | python3.12 -m pip install pytz && \
  yes | python3.12 -m pip install youtube-search && \
- yes | python3.12 -m pip install "discord.py[voice] @ git+https://github.com/rapptz/discord.py"
+ yes | python3.12 -m pip install "discord.py[voice]==2.7.1" "davey>=0.1.7,<0.2"
 
 RUN curl -fsSL https://deno.land/install.sh | sh
 

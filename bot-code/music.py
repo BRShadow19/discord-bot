@@ -23,6 +23,11 @@ class Music(commands.Cog):
     self.queuePages = []
     self.currentPage = 0
 
+  @commands.command()
+  async def vcdebug(self, ctx):
+    c = ctx.voice_client._connection
+    await ctx.send(f"dave_ver={c.dave_protocol_version} can_encrypt={c.can_encrypt} "
+                   f"mode={ctx.voice_client.mode} privacy_code={ctx.voice_client.voice_privacy_code}")
 
   @commands.command()
   async def join(self, ctx, *, channel: discord.VoiceChannel):
